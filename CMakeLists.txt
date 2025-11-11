@@ -117,7 +117,7 @@ if(MSVC)
 	  $<$<CONFIG:Release>:/MT>
 	  $<$<CONFIG:Debug>:/MTd>
 	  $<$<CONFIG:MinSizeRel>:/MT>
-	  $<$<CONFIG:RelWithDebgInfo>:/MTd>
+	  $<$<CONFIG:RelWithDebInfo>:/MTd>
 	  )
   endif()
   if(MSVC_VERSION LESS_EQUAL "1800")
